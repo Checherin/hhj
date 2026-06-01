@@ -1,0 +1,60 @@
+.block_form {
+    max-width: 580px;
+    background-color: #fff;
+    margin: 40px auto;
+    border-radius: 10px;
+    box-shadow: rgb(216, 216, 216) 10px 10px;
+}
+.block_form h2{
+    text-align: center;
+    padding-top: 10px;
+}
+.block_form form{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin: 10px;
+}
+.block_form form label{
+    font-size: 28px;
+    margin-bottom: 5px;
+    margin-top: 5px;
+}
+.block_form form input, .block_form form select{
+    padding: 10px;
+    background-color: #f1f1f1;
+    border: 1px solid gray;
+    border-radius: 8px;
+    font-size: large;
+    margin: 3px;
+}
+.block_form a{
+    color: blue;
+    text-decoration: none;
+}
+.block_form a:hover{
+    text-decoration: underline;
+}
+.block_form form button{
+    padding: 10px;
+    border: 1px solid gray;
+    border-radius: 8px;
+    margin: 10px auto 0px auto;
+    font-size: medium;
+    font-size: 24px;
+    background-color: rgb(231, 231, 231);
+}
+.block_form form button:hover{
+    background-color: rgb(199, 199, 199);
+}
+@media(max-width:625px){
+    .block_form{
+        margin: 15px 20px;
+    }
+    .block_form h2{
+        font-size: 32px;
+    }
+    .block_form input, .block_form select{
+        font-size: 26px;
+    }
+}

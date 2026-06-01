@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form method="post">
+        <label>Выберите книгу</label>
+        <select name="book">
+            <option disabled selected>Книга</option>
+            <option value="Мастер и Маргарита">Мастер и Маргарита</option>
+            <option value="Станционный смотритель">Станционный смотритель</option>
+            <option value="Толстый и тонкий">Толстый и тонкий</option>
+        </select>
+        <label>Выберите желаемую дату</label>
+        <input type="date" name="date">
+        <label>Выберите способ оплаты</label>
+        <select name="oplata">
+            <option disabled selected>Способ</option>
+            <option value="Переводом по номеру телефона">Переводом по номеру телефона</option>
+            <option value="Наличными">Наличными</option>
+        </select>
+        <button type="submit">Зарегистрироваться</button>
+        <p>Уже есть заявки? <a href="./user_table.php">Мои заявки!</a></p>
+    </form>
+    <table>
+        <thead>
+            <tr>
+                <th>№</th>
+                <th>Книга</th>
+                <th>Желаемая дата</th>
+                <th>Способ оплаты</th>
+                <th>Статус</th>
+            </tr>
+        </thead>
+    </table>
+</body>
+</html>

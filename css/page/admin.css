@@ -1,0 +1,50 @@
+/* Таблица с заявками */
+.admin_table{
+    max-width: 1600px;
+    margin: 30px auto;
+    background-color: #fff;
+    text-align: center;
+    overflow-x: auto;
+}
+.admin_table h2{
+    padding: 10px;
+    text-align: center;
+}
+.admin_table table{
+    border-collapse: collapse;
+    text-align: center;
+    margin: 0px auto 10px auto;
+    min-width: 1400px;
+    font-size: 24px;
+}
+.admin_table table th, .admin_table table td{
+    border: 1px solid black;
+    padding: 10px;
+}
+.admin_table button{
+    border: 1px solid gray;
+    padding: 10px;
+    font-size: medium;
+    font-size: 20px;
+    border-radius: 10px;
+}
+@media(max-width:820px){
+    header h1{
+        font-size: 32px;
+    }
+    nav{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    nav a{
+        width: 80%;
+        font-size: 28px;
+    }
+    .admin_table h2{
+        font-size: 32px;
+    }
+    .admin_table table{
+        font-size: 24px;
+    }
+}
